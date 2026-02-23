@@ -1,0 +1,54 @@
+/* Center everything */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f0f1a;
+  font-family: 'Courier New', monospace;
+}
+
+/* Stopwatch card */
+div {
+  background: #111827;
+  padding: 35px 45px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+  border: 2px solid #22d3ee;
+}
+
+/* Time */
+h1 {
+  font-size: 3.2rem;
+  color: #22d3ee;
+  margin-bottom: 25px;
+  text-shadow: 0 0 15px rgba(34, 211, 238, 0.8);
+}
+
+/* Buttons */
+button {
+  background: transparent;
+  color: #22d3ee;
+  border: 2px solid #22d3ee;
+  padding: 10px 20px;
+  margin: 0 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+button:hover {
+  background: #22d3ee;
+  color: #0f172a;
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.9);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.92);
+}
